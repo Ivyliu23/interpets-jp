@@ -1,0 +1,638 @@
+{
+  "version": "1.0.0",
+  "totalChars": 46,
+  "rows": [
+    {
+      "rowId": "a",
+      "title": "あ行 · 元音基础（5个）",
+      "tip": "日语只有 5 个元音，比韩语简单得多！注意「う」嘴唇微收不撅嘴（介于韩语 우 和 으 之间）。",
+      "chars": [
+        {
+          "id": "k_a",
+          "h": "あ",
+          "k": "ア",
+          "r": "a",
+          "ko": "아",
+          "wordJp": "アプリ",
+          "wordZh": "手机 App",
+          "tts": "あ",
+          "audioUrl": "audio/kana/k_a.mp3"
+        },
+        {
+          "id": "k_i",
+          "h": "い",
+          "k": "イ",
+          "r": "i",
+          "ko": "이",
+          "wordJp": "いらっしゃいませ",
+          "wordZh": "欢迎光临",
+          "tts": "い",
+          "audioUrl": "audio/kana/k_i.mp3"
+        },
+        {
+          "id": "k_u",
+          "h": "う",
+          "k": "ウ",
+          "r": "u",
+          "ko": "우(不撅嘴)",
+          "wordJp": "ウェア / ウェブ",
+          "wordZh": "网页/软件",
+          "tts": "う",
+          "audioUrl": "audio/kana/k_u.mp3"
+        },
+        {
+          "id": "k_e",
+          "h": "え",
+          "k": "エ",
+          "r": "e",
+          "ko": "에",
+          "wordJp": "エアカーテン",
+          "wordZh": "防臭风幕",
+          "tts": "え",
+          "audioUrl": "audio/kana/k_e.mp3"
+        },
+        {
+          "id": "k_o",
+          "h": "お",
+          "k": "オ",
+          "r": "o",
+          "ko": "오",
+          "wordJp": "オープン設計",
+          "wordZh": "半开放设计",
+          "tts": "お",
+          "audioUrl": "audio/kana/k_o.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ka",
+      "title": "か行 · 高频宠电词（5个）",
+      "tip": "词首读轻送气（像韩语 카/키），词中不带强送气；加上两点「゛」变浊音 がぎぐげご。",
+      "chars": [
+        {
+          "id": "k_ka",
+          "h": "か",
+          "k": "カ",
+          "r": "ka",
+          "ko": "카",
+          "wordJp": "カメラ / カタログ",
+          "wordZh": "摄像头 / 目录",
+          "tts": "か",
+          "audioUrl": "audio/kana/k_ka.mp3"
+        },
+        {
+          "id": "k_ki",
+          "h": "き",
+          "k": "キ",
+          "r": "ki",
+          "ko": "키",
+          "wordJp": "給水器(きゅうすいき)",
+          "wordZh": "饮水机",
+          "tts": "き",
+          "audioUrl": "audio/kana/k_ki.mp3"
+        },
+        {
+          "id": "k_ku",
+          "h": "く",
+          "k": "ク",
+          "r": "ku",
+          "ko": "쿠",
+          "wordJp": "クラウド",
+          "wordZh": "云端",
+          "tts": "く",
+          "audioUrl": "audio/kana/k_ku.mp3"
+        },
+        {
+          "id": "k_ke",
+          "h": "け",
+          "k": "ケ",
+          "r": "ke",
+          "ko": "케",
+          "wordJp": "ケース / パッケージ",
+          "wordZh": "外盒 / 包装",
+          "tts": "け",
+          "audioUrl": "audio/kana/k_ke.mp3"
+        },
+        {
+          "id": "k_ko",
+          "h": "こ",
+          "k": "コ",
+          "r": "ko",
+          "ko": "코",
+          "wordJp": "コード / 子猫",
+          "wordZh": "电源线 / 幼猫",
+          "tts": "こ",
+          "audioUrl": "audio/kana/k_ko.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "sa",
+      "title": "さ行 · 样品与传感器（5个）",
+      "tip": "「し」读作 shi（韩语 시），不要读成 si；「す」不撅嘴。",
+      "chars": [
+        {
+          "id": "k_sa",
+          "h": "さ",
+          "k": "サ",
+          "r": "sa",
+          "ko": "사",
+          "wordJp": "サンプル",
+          "wordZh": "样品",
+          "tts": "さ",
+          "audioUrl": "audio/kana/k_sa.mp3"
+        },
+        {
+          "id": "k_shi",
+          "h": "し",
+          "k": "シ",
+          "r": "shi",
+          "ko": "시",
+          "wordJp": "システム",
+          "wordZh": "系统",
+          "tts": "し",
+          "audioUrl": "audio/kana/k_shi.mp3"
+        },
+        {
+          "id": "k_su",
+          "h": "す",
+          "k": "ス",
+          "r": "su",
+          "ko": "스",
+          "wordJp": "スマート / スマホ",
+          "wordZh": "智能 / 手机",
+          "tts": "す",
+          "audioUrl": "audio/kana/k_su.mp3"
+        },
+        {
+          "id": "k_se",
+          "h": "せ",
+          "k": "セ",
+          "r": "se",
+          "ko": "세",
+          "wordJp": "センサー",
+          "wordZh": "传感器",
+          "tts": "せ",
+          "audioUrl": "audio/kana/k_se.mp3"
+        },
+        {
+          "id": "k_so",
+          "h": "そ",
+          "k": "ソ",
+          "r": "so",
+          "ko": "소",
+          "wordJp": "ソフト",
+          "wordZh": "软件",
+          "tts": "そ",
+          "audioUrl": "audio/kana/k_so.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ta",
+      "title": "た行 · 猫砂盆与定位器（5个）",
+      "tip": "注意两个特殊读音：「ち=chi(치)」、「つ=tsu(츠，舌尖轻抵上齿背)」。小写的「っ/ッ」表示停顿一拍！",
+      "chars": [
+        {
+          "id": "k_ta",
+          "h": "た",
+          "k": "タ",
+          "r": "ta",
+          "ko": "타",
+          "wordJp": "タンク / 担当",
+          "wordZh": "水箱 / 负责人",
+          "tts": "た",
+          "audioUrl": "audio/kana/k_ta.mp3"
+        },
+        {
+          "id": "k_chi",
+          "h": "ち",
+          "k": "チ",
+          "r": "chi",
+          "ko": "치",
+          "wordJp": "チェック",
+          "wordZh": "检查",
+          "tts": "ち",
+          "audioUrl": "audio/kana/k_chi.mp3"
+        },
+        {
+          "id": "k_tsu",
+          "h": "つ",
+          "k": "ツ",
+          "r": "tsu",
+          "ko": "츠(轻擦)",
+          "wordJp": "通話(つうわ)",
+          "wordZh": "双向通话",
+          "tts": "つ",
+          "audioUrl": "audio/kana/k_tsu.mp3"
+        },
+        {
+          "id": "k_te",
+          "h": "て",
+          "k": "テ",
+          "r": "te",
+          "ko": "테",
+          "wordJp": "テスト販売",
+          "wordZh": "试销",
+          "tts": "て",
+          "audioUrl": "audio/kana/k_te.mp3"
+        },
+        {
+          "id": "k_to",
+          "h": "と",
+          "k": "ト",
+          "r": "to",
+          "ko": "토",
+          "wordJp": "トイレ / トラッカー",
+          "wordZh": "猫砂盆 / 定位器",
+          "tts": "と",
+          "audioUrl": "audio/kana/k_to.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "na",
+      "title": "な行 · 常用语法与数字（5个）",
+      "tip": "发音和韩语 나/니/누/네/노 几乎一模一样！「の」就是韩语的「의」，几乎每句话都有。",
+      "chars": [
+        {
+          "id": "k_na",
+          "h": "な",
+          "k": "ナ",
+          "r": "na",
+          "ko": "나",
+          "wordJp": "何台(なんだい)",
+          "wordZh": "多少台",
+          "tts": "な",
+          "audioUrl": "audio/kana/k_na.mp3"
+        },
+        {
+          "id": "k_ni",
+          "h": "に",
+          "k": "ニ",
+          "r": "ni",
+          "ko": "니",
+          "wordJp": "ニオイ / 日本向け",
+          "wordZh": "异味 / 面向日本",
+          "tts": "に",
+          "audioUrl": "audio/kana/k_ni.mp3"
+        },
+        {
+          "id": "k_nu",
+          "h": "ぬ",
+          "k": "ヌ",
+          "r": "nu",
+          "ko": "누",
+          "wordJp": "ぬるま湯",
+          "wordZh": "温水",
+          "tts": "ぬ",
+          "audioUrl": "audio/kana/k_nu.mp3"
+        },
+        {
+          "id": "k_ne",
+          "h": "ね",
+          "k": "ネ",
+          "r": "ne",
+          "ko": "네",
+          "wordJp": "猫(ねこ) / 念のため",
+          "wordZh": "猫 / 保险起见",
+          "tts": "ね",
+          "audioUrl": "audio/kana/k_ne.mp3"
+        },
+        {
+          "id": "k_no",
+          "h": "の",
+          "k": "ノ",
+          "r": "no",
+          "ko": "노",
+          "wordJp": "納期(のうき)",
+          "wordZh": "交期",
+          "tts": "の",
+          "audioUrl": "audio/kana/k_no.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ha",
+      "title": "は行 · 滤芯与宠物词（5个）",
+      "tip": "「ふ」是双唇轻吹气 fu；加「゛」变 b 行（バッテリー），加「゜」变 p 行（ペット / パッケージ）！",
+      "chars": [
+        {
+          "id": "k_ha",
+          "h": "は",
+          "k": "ハ",
+          "r": "ha",
+          "ko": "하(助词读와)",
+          "wordJp": "猫ハウス",
+          "wordZh": "猫窝",
+          "tts": "は",
+          "audioUrl": "audio/kana/k_ha.mp3"
+        },
+        {
+          "id": "k_hi",
+          "h": "ひ",
+          "k": "ヒ",
+          "r": "hi",
+          "ko": "히",
+          "wordJp": "品質管理",
+          "wordZh": "品质管理",
+          "tts": "ひ",
+          "audioUrl": "audio/kana/k_hi.mp3"
+        },
+        {
+          "id": "k_fu",
+          "h": "ふ",
+          "k": "フ",
+          "r": "fu",
+          "ko": "후(双唇轻吹)",
+          "wordJp": "フィルター / フード",
+          "wordZh": "滤芯 / 宠粮",
+          "tts": "ふ",
+          "audioUrl": "audio/kana/k_fu.mp3"
+        },
+        {
+          "id": "k_he",
+          "h": "へ",
+          "k": "ヘ",
+          "r": "he",
+          "ko": "헤",
+          "wordJp": "弊社(へいしゃ)",
+          "wordZh": "敝司",
+          "tts": "へ",
+          "audioUrl": "audio/kana/k_he.mp3"
+        },
+        {
+          "id": "k_ho",
+          "h": "ほ",
+          "k": "ホ",
+          "r": "ho",
+          "ko": "호",
+          "wordJp": "本体(ほんたい)",
+          "wordZh": "主机",
+          "tts": "ほ",
+          "audioUrl": "audio/kana/k_ho.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ma",
+      "title": "ま行 · 玩偶与电机（5个）",
+      "tip": "与韩语 마/미/무/메/모 完全对应，最好认的一行！",
+      "chars": [
+        {
+          "id": "k_ma",
+          "h": "ま",
+          "k": "マ",
+          "r": "ma",
+          "ko": "마",
+          "wordJp": "マスコット / マット",
+          "wordZh": "玩偶 / 控砂垫",
+          "tts": "ま",
+          "audioUrl": "audio/kana/k_ma.mp3"
+        },
+        {
+          "id": "k_mi",
+          "h": "み",
+          "k": "ミ",
+          "r": "mi",
+          "ko": "미",
+          "wordJp": "見守り / ミニ",
+          "wordZh": "看护 / Mini款",
+          "tts": "み",
+          "audioUrl": "audio/kana/k_mi.mp3"
+        },
+        {
+          "id": "k_mu",
+          "h": "む",
+          "k": "ム",
+          "r": "mu",
+          "ko": "무",
+          "wordJp": "ドライルーム",
+          "wordZh": "烘干箱",
+          "tts": "む",
+          "audioUrl": "audio/kana/k_mu.mp3"
+        },
+        {
+          "id": "k_me",
+          "h": "め",
+          "k": "メ",
+          "r": "me",
+          "ko": "메",
+          "wordJp": "メーカー / メール",
+          "wordZh": "工厂 / 邮件",
+          "tts": "め",
+          "audioUrl": "audio/kana/k_me.mp3"
+        },
+        {
+          "id": "k_mo",
+          "h": "も",
+          "k": "モ",
+          "r": "mo",
+          "ko": "모",
+          "wordJp": "モーター / モデル",
+          "wordZh": "电机 / 型号",
+          "tts": "も",
+          "audioUrl": "audio/kana/k_mo.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ya",
+      "title": "や行 · 容量与无线（3个）",
+      "tip": "只有 3 个音（や/ゆ/よ），和韩语 야/유/요 对应。",
+      "chars": [
+        {
+          "id": "k_ya",
+          "h": "や",
+          "k": "ヤ",
+          "r": "ya",
+          "ko": "야",
+          "wordJp": "ワイヤレス",
+          "wordZh": "无线款",
+          "tts": "や",
+          "audioUrl": "audio/kana/k_ya.mp3"
+        },
+        {
+          "id": "k_yu",
+          "h": "ゆ",
+          "k": "ユ",
+          "r": "yu",
+          "ko": "유",
+          "wordJp": "ゆっくり",
+          "wordZh": "慢慢地",
+          "tts": "ゆ",
+          "audioUrl": "audio/kana/k_yu.mp3"
+        },
+        {
+          "id": "k_yo",
+          "h": "よ",
+          "k": "ヨ",
+          "r": "yo",
+          "ko": "요",
+          "wordJp": "容量(ようりょう)",
+          "wordZh": "容量",
+          "tts": "よ",
+          "audioUrl": "audio/kana/k_yo.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "ra",
+      "title": "ら行 · 机器人与起订量（5个）",
+      "tip": "对应韩语 라/리/루/레/로（轻弹舌，不卷舌），宠电外来语出现率极高！",
+      "chars": [
+        {
+          "id": "k_ra",
+          "h": "ら",
+          "k": "ラ",
+          "r": "ra",
+          "ko": "라",
+          "wordJp": "ブラシレス",
+          "wordZh": "无刷(电机)",
+          "tts": "ら",
+          "audioUrl": "audio/kana/k_ra.mp3"
+        },
+        {
+          "id": "k_ri",
+          "h": "り",
+          "k": "リ",
+          "r": "ri",
+          "ko": "리",
+          "wordJp": "リットル / リードタイム",
+          "wordZh": "升 / 交期",
+          "tts": "り",
+          "audioUrl": "audio/kana/k_ri.mp3"
+        },
+        {
+          "id": "k_ru",
+          "h": "る",
+          "k": "ル",
+          "r": "ru",
+          "ko": "루",
+          "wordJp": "サンプル / モデル",
+          "wordZh": "样品 / 型号",
+          "tts": "る",
+          "audioUrl": "audio/kana/k_ru.mp3"
+        },
+        {
+          "id": "k_re",
+          "h": "れ",
+          "k": "レ",
+          "r": "re",
+          "ko": "레",
+          "wordJp": "レーダー / レーザー",
+          "wordZh": "雷达 / 激光",
+          "tts": "れ",
+          "audioUrl": "audio/kana/k_re.mp3"
+        },
+        {
+          "id": "k_ro",
+          "h": "ろ",
+          "k": "ロ",
+          "r": "ro",
+          "ko": "로",
+          "wordJp": "ロボット / ロット",
+          "wordZh": "机器人 / 起订量",
+          "tts": "ろ",
+          "audioUrl": "audio/kana/k_ro.mp3"
+        }
+      ]
+    },
+    {
+      "rowId": "wa",
+      "title": "わ行 + 拨音ん（3个）",
+      "tip": "「を」只做宾语助词（对应韩语 을/를），读作 o；「ん/ン」是独立占一拍的鼻音！",
+      "chars": [
+        {
+          "id": "k_wa",
+          "h": "わ",
+          "k": "ワ",
+          "r": "wa",
+          "ko": "와",
+          "wordJp": "ワイヤレス / ワット",
+          "wordZh": "无线 / 瓦特",
+          "tts": "わ",
+          "audioUrl": "audio/kana/k_wa.mp3"
+        },
+        {
+          "id": "k_wo",
+          "h": "を",
+          "k": "ヲ",
+          "r": "o",
+          "ko": "오(宾格을/를)",
+          "wordJp": "名刺を交換",
+          "wordZh": "交换名片",
+          "tts": "を",
+          "audioUrl": "audio/kana/k_wo.mp3"
+        },
+        {
+          "id": "k_n",
+          "h": "ん",
+          "k": "ン",
+          "r": "n",
+          "ko": "ㄴ/ㅁ/ㅇ(独立一拍)",
+          "wordJp": "センサー / 安全",
+          "wordZh": "传感器 / 安全",
+          "tts": "ん",
+          "audioUrl": "audio/kana/k_n.mp3"
+        }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "c_01",
+      "category": "清浊音辨听（韩语高危）",
+      "title": "か行 vs が行（右上角加两点 ゛ 变浊音）",
+      "pairJp": "カタログ（目录） ／ 技適・ぎてき（无线认证）",
+      "tip": "韩语靠送气/紧音区分，日语靠声带震动区分清浊。听准「ぎ」的浊音震动！",
+      "tts": "カタログ。ぎてき。",
+      "audioUrl": "audio/kana/c_01.mp3"
+    },
+    {
+      "id": "c_02",
+      "category": "清浊音辨听（韩语高危）",
+      "title": "た行 vs だ行（台数 だい 是浊音！）",
+      "pairJp": "対応・たいおう（对应） ／ 千台・せんだい（1000台）",
+      "tip": "展位报数量用「だい（台）」，注意和「たい」区分开。",
+      "tts": "たいおう。せんだい。",
+      "audioUrl": "audio/kana/c_02.mp3"
+    },
+    {
+      "id": "c_03",
+      "category": "半浊音 ゜ vs 浊音 ゛",
+      "title": "ば行(b) vs ぱ行(p)（外来语高频）",
+      "pairJp": "バッテリー（电池） ／ パッケージ（包装）",
+      "tip": "加两点「゛」读 b，加小圆圈「゜」读 p，认准「バ」与「パ」！",
+      "tts": "バッテリー。パッケージ。",
+      "audioUrl": "audio/kana/c_03.mp3"
+    },
+    {
+      "id": "c_04",
+      "category": "促音 っ / ッ（停顿一拍）",
+      "title": "不要压成韩语紧音收尾，要空出一拍！",
+      "pairJp": "ペット ／ ロボット ／ 最小ロット ／ ゆっくり",
+      "tip": "看到小写的「っ / ッ」，心里停顿半秒再爆破出下一个辅音。",
+      "tts": "ペット。ロボット。さいしょうロット。ゆっくり。",
+      "audioUrl": "audio/kana/c_04.mp3"
+    },
+    {
+      "id": "c_05",
+      "category": "长音 ー（拉满两拍）",
+      "title": "韩语外来语常吞短音，日语必须拉长「ー」！",
+      "pairJp": "メーカー ／ モーター ／ センサー ／ フィルター",
+      "tip": "横杠「ー」表示把前一个元音拉长一拍，拉准立刻像日本人说话！",
+      "tts": "メーカー。モーター。センサー。フィルター。",
+      "audioUrl": "audio/kana/c_05.mp3"
+    },
+    {
+      "id": "c_06",
+      "category": "拨音 ん / ン（独立占拍）",
+      "title": "不贴在前字尾巴，独立给一拍鼻音",
+      "pairJp": "サンプル ／ あんぜん（安全） ／ たんとう（担当）",
+      "tip": "「サ・ン・プ・ル」是 4 拍，不是韩语「샘플」2 拍，放慢节拍就很自然。",
+      "tts": "サンプル。あんぜん。たんとう。",
+      "audioUrl": "audio/kana/c_06.mp3"
+    }
+  ]
+}

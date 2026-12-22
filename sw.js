@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'interpets-jp-shell-v1';
+const SHELL_CACHE = 'interpets-jp-shell-v2';
 const AUDIO_CACHE = 'interpets-jp-audio-v1';
 const BASE = '/interpets-jp/';
 
@@ -8,6 +8,7 @@ const CORE_ASSETS = [
   `${BASE}manifest.webmanifest`,
   `${BASE}data/curriculum.json`,
   `${BASE}data/cheat_sheet.json`,
+  `${BASE}data/kana.json`,
   `${BASE}icons/icon-192.png`,
   `${BASE}icons/apple-touch-icon.png`,
 ];
