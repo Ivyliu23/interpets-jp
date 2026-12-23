@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'interpets-jp-shell-v3';
+const SHELL_CACHE = 'interpets-jp-shell-v4';
 const AUDIO_CACHE = 'interpets-jp-audio-v2';
 const BASE = '/interpets-jp/';
 
@@ -129,7 +129,32 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation / app shell / JS / CSS: Cache-First + background revalidate
+  // Navigation / index.html: Network-First with cache fallback so future updates never load stale hashed JS/CSS
+  if (req.mode === 'navigate' || url.pathname === BASE || url.pathname.endsWith('.html')) {
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        try {
+          const netRes = await fetch(req, { cache: 'no-cache' });
+          if (netRes && netRes.status === 200) {
+            cache.put(`${BASE}index.html`, netRes.clone());
+            cache.put(BASE, netRes.clone());
+          }
+          return netRes;
+        } catch {
+          return (
+            (await cache.match(req)) ||
+            (await cache.match(`${BASE}index.html`)) ||
+            (await cache.match(BASE)) ||
+            new Response('Offline', { status: 503 })
+          );
+        }
+      })()
+    );
+    return;
+  }
+
+  // Hashed JS / CSS / static icons: Cache-First + background revalidate
   event.respondWith(
     (async () => {
       const cache = await caches.open(SHELL_CACHE);
@@ -149,9 +174,6 @@ self.addEventListener('fetch', (event) => {
       }
       const net = await fetchPromise;
       if (net) return net;
-      if (req.mode === 'navigate') {
-        return (await cache.match(`${BASE}index.html`)) || new Response('Offline', { status: 503 });
-      }
       return new Response('Offline', { status: 503 });
     })()
   );
