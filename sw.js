@@ -1,5 +1,5 @@
-const SHELL_CACHE = 'interpets-jp-shell-v2';
-const AUDIO_CACHE = 'interpets-jp-audio-v1';
+const SHELL_CACHE = 'interpets-jp-shell-v3';
+const AUDIO_CACHE = 'interpets-jp-audio-v2';
 const BASE = '/interpets-jp/';
 
 const CORE_ASSETS = [
